@@ -1,0 +1,33 @@
+﻿# ---- data (never commit patient-level data) ----
+*.csv
+*.parquet
+*.feather
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+*.sas7bdat
+*.dta
+*.rds
+data/
+new-figs/
+
+# ---- notebook checkpoints ----
+.ipynb_checkpoints/
+
+# ---- python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# ---- environments ----
+.venv/
+venv/
+env/
+
+# ---- os / editor ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
